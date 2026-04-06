@@ -95,7 +95,7 @@ pm2 startup
 The app will listen on:
 
 - `HOSTNAME=127.0.0.1`
-- `PORT=3000`
+- `PORT=3001`
 
 ### 5. Configure Nginx as a reverse proxy
 
@@ -107,7 +107,7 @@ server {
     server_name your-domain.com www.your-domain.com;
 
     location / {
-        proxy_pass http://127.0.0.1:3000;
+        proxy_pass http://127.0.0.1:3001;
         proxy_http_version 1.1;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
@@ -132,7 +132,7 @@ After DNS points to the VPS, use Let's Encrypt / Certbot to enable HTTPS.
 - `npm ci` completed successfully
 - `npm run build:standalone` completed successfully
 - PM2 process is online
-- Nginx proxies to `127.0.0.1:3000`
+- Nginx proxies to `127.0.0.1:3001`
 - DNS points to the VPS
 - SSL certificate is installed
 

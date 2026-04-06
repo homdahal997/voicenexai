@@ -9,7 +9,7 @@ module.exports = {
       env_production: {
         NODE_ENV: "production",
         HOSTNAME: "127.0.0.1",
-        PORT: "3000",
+        PORT: "3001",
       },
     },
   ],

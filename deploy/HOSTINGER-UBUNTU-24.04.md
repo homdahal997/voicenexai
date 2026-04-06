@@ -126,7 +126,7 @@ sudo certbot renew --dry-run
 ## 11. Verify the deployment
 
 ```bash
-curl -I http://127.0.0.1:3000
+curl -I http://127.0.0.1:3001
 curl -I https://voicenexai.com
 pm2 status
 sudo systemctl status nginx
@@ -157,7 +157,7 @@ sudo systemctl reload nginx
 
 ## Notes
 
-- PM2 starts the app on `127.0.0.1:3000`.
-- Nginx proxies public traffic to `127.0.0.1:3000`.
-- `www.voicenexai.com` is redirected to `voicenexai.com` in the included Nginx config.
+- PM2 starts the app on `127.0.0.1:3001`.
+- Nginx proxies public traffic to `127.0.0.1:3001`.
+- `www.voicenexai.com` is redirected to `https://voicenexai.com` in the included Nginx config.
 - If you later add environment variables, place them in PM2 or a server-side env file, not in the repo.
